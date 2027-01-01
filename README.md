@@ -1,4 +1,7 @@
 # SleepRGB
+
+> **NOTE: This project is abandoned. I do not use Windows or SignalRGB any more.**
+
 Even though there are options in SignalRGB for turning off lighting when the computer/monitor sleeps or locks, it appears that many (including me) cannot get this function to work whatsoever.
 
 This seems to be a long standing issue and I'm impatient and OCD, so this is my attempt at a kludge to create more reliable sleep (lights-out) functionality via an open source windows utility. This is largely just an excersize to dust off my Google, Stack Overflow, and YouTube coding certifications. :D  I'm sharing this application in case anyone else would like to have this functionality with SignalRGB without too much trouble. 
